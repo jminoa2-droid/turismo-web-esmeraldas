@@ -1,0 +1,20 @@
+PROYECTO TURISMO-WEB — ESMERALDAS, ECUADOR
+
+Cómo abrirlo en Visual Studio Code:
+1. Descarga turismo-web.zip y extrae su contenido.
+2. Abre Visual Studio Code.
+3. Ve a Archivo > Abrir carpeta...
+4. Selecciona la carpeta turismo-web que extrajiste.
+5. En el panel izquierdo verás index.html, pages, imgs, docs y style.css.
+6. Haz clic en index.html para revisar el código.
+7. Para visualizarlo, instala la extensión Live Server (Extensiones, busca “Live Server”, instalar).
+8. Luego haz clic derecho en index.html y selecciona “Open with Live Server”.
+   Si no tienes Live Server, abre index.html con doble clic desde el Explorador de archivos.
+
+ANTES DE ENTREGAR:
+- Completa la carrera y fecha en index.html.
+- Revisa y completa los datos de la portada del PDF.
+- Las imágenes incluidas son ilustraciones digitales de apoyo, no fotografías documentales.
+  Si se exigen fotos reales, reemplázalas por fotografías propias o con licencia, conservando
+  los nombres img1.jpg, img2.jpg e img3.jpg en cada carpeta.
+- El PDF es una plantilla: agrega tus capturas reales de VS Code, navegador y GitHub.
